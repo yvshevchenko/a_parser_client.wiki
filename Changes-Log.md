@@ -22,11 +22,11 @@ API.ping_a_parser renamed to API.ping
 
 Added API calls
 
-	-	getAccountsCount	
-	-	getProxies	
-	-	update	
-	-	getTaskResultsFile	
-	-	deleteTaskResultsFile	
-	-	moveTask	
-	-	getParserInfo	
-	-	getParserPreset	
+-	getAccountsCount	
+-	getProxies	
+-	update	
+-	getTaskResultsFile	
+-	deleteTaskResultsFile	
+-	moveTask	
+-	getParserInfo	
+-	getParserPreset	
