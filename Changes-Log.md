@@ -1,6 +1,6 @@
 # Gem Changes history
 
-0.1.6
+### 0.1.6
 
 Added API calls
 
@@ -14,7 +14,11 @@ Added API calls
 
 API.ping_a_parser renamed to API.ping
 
-0.1.5
+
+
+***
+
+### 0.1.5
 
 Added API calls
 
