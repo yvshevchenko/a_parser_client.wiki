@@ -12,7 +12,7 @@ Added API calls
 -	addTask
 -	changeTaskStatus
 
-API.ping_a_parser renamed to API.ping
+`API.ping_a_parser` renamed to `API.ping`
 
 
 
