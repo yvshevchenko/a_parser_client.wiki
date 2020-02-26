@@ -1,5 +1,19 @@
 # Gem Changes history
 
+0.1.6
+
+Added API calls
+
+-	ping
+-	info
+- 	getTaskList
+-	getTaskState
+-	getTaskConf
+-	addTask
+-	changeTaskStatus
+
+API.ping_a_parser renamed to API.ping
+
 0.1.5
 
 Added API calls
