@@ -1,5 +1,13 @@
 # Gem Changes history
 
+### 0.1.7
+
+Added API calls
+
+-	oneRequest
+-	bulkRequest
+
+
 ### 0.1.6
 
 Added API calls
