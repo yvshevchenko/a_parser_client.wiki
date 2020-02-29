@@ -1,5 +1,13 @@
 # Gem Changes history
 
+### 0.1.9
+
+rake version dependency updated
+
+### 0.1.8
+
+Control class added for various parser tasks implementation
+
 ### 0.1.7
 
 Added API calls
